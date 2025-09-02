@@ -12,7 +12,7 @@ This project implements a Convolutional Neural Network (CNN) based object detect
 SE4050-Lab-4/
 │
 ├── autonomous_driving_application_car_detection.ipynb  # Main Jupyter Notebook
-├── README.md                                          # This file
+├── README.md                                          
 │
 ├── Lab 4/                                             # Original lab resources
 │   ├── images/                                        # Dataset of road scenes
